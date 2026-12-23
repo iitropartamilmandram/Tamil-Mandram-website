@@ -57,6 +57,7 @@ h2 .ta{display:block;color:var(--gold);font-weight:700;font-size:clamp(1.7rem,3.
 h2 .en{display:block;font:500 clamp(1.25rem,2.2vw,1.55rem)/1.35 "Fraunces",serif}
 .sub{color:var(--muted);margin-top:12px;max-width:60ch}
 form{margin-top:36px}
+select{text-overflow:ellipsis}.fields>*{min-width:0}
 .fields{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
 .full{grid-column:1/-1}
 label,legend{display:block;margin-bottom:9px;line-height:1.5}
@@ -66,7 +67,8 @@ input,select,textarea{width:100%;min-height:52px;padding:13px 16px;border:1px so
 textarea{min-height:104px;resize:vertical;display:block}
 ::placeholder{color:var(--faint);opacity:1}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
-select{appearance:none;-webkit-appearance:none;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23e9a93a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:42px}
+optgroup{color:#7a1020;background:#fff;font-style:normal}
+select{text-overflow:ellipsis;appearance:none;-webkit-appearance:none;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23e9a93a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:42px}
 option{color:#222;background:#fff}
 fieldset{border:0;border-block:1px solid var(--line-2);padding:28px 0}
 legend{float:left;width:100%;margin-bottom:18px}
@@ -182,8 +184,14 @@ footer a{color:var(--gold);overflow-wrap:anywhere}
     <div class="fields">
       <div><label for="name"><span class="ta" lang="ta">பெயர்</span><span class="en">Name</span></label><input id="name" name="name" type="text" required autocomplete="name"></div>
       <div><label for="email"><span class="ta" lang="ta">மின்னஞ்சல்</span><span class="en">Email</span></label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
-      <div><label for="phone"><span class="ta" lang="ta">வாட்ஸ்அப் எண்</span><span class="en">WhatsApp number (optional)</span></label><input id="phone" name="whatsapp" type="tel" autocomplete="tel"></div>
-      <div><label for="dept"><span class="ta" lang="ta">துறை / பதிவு எண்</span><span class="en">Department / Roll no. (optional)</span></label><input id="dept" name="department" type="text"></div>
+      <div><label for="phone"><span class="ta" lang="ta">கைபேசி எண்</span><span class="en">Mobile number (optional)</span></label><input id="phone" name="mobile" type="tel" autocomplete="tel" pattern="[0-9+ \-]{10,17}" title="10 digit mobile number"></div>
+      <div><label for="dept"><span class="ta" lang="ta">துறை</span><span class="en">Department (optional)</span></label>
+        <select id="dept" name="department">
+            <option value="" selected>தேர்ந்தெடுக்கவும் · Select one</option>
+            <optgroup label="பொறியியல் · Engineering &amp; Technology"><option>BioMedical Engineering</option><option>Chemical Engineering</option><option>Civil Engineering</option><option>Computer Science &amp; Engineering</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>Metallurgical &amp; Materials Engineering</option></optgroup>
+            <optgroup label="அறிவியல், மானுடவியல் · Sciences &amp; Humanities"><option>Chemistry</option><option>Physics</option><option>Mathematics</option><option>Humanities &amp; Social Sciences</option></optgroup>
+            <optgroup label="பள்ளி, மையங்கள் · Schools &amp; Centres"><option>School of Artificial Intelligence and Data Engineering (sAIDE)</option><option>Centres / Hubs / Startups</option><option>Other</option></optgroup>
+        </select></div>
       <div class="full"><label for="role"><span class="ta" lang="ta">நீங்கள் யார்?</span><span class="en">You are a…</span></label>
         <select id="role" name="role" required>
           <option value="" disabled selected>தேர்ந்தெடுக்கவும் · Select one</option>
@@ -206,8 +214,8 @@ footer a{color:var(--gold);overflow-wrap:anywhere}
         <input type="hidden" name="total_people" id="totalField">
       </fieldset>
 
-      <div class="full"><label for="with"><span class="ta" lang="ta">உங்களுடன் யார் வருகிறார்கள்?</span><span class="en">Who is coming with you? (optional)</span></label><textarea id="with" name="coming_with" placeholder="Names, or e.g. wife, daughter, two friends"></textarea></div>
-      <div class="full"><label for="msg"><span class="ta" lang="ta">வேறு ஏதேனும் சொல்ல வேண்டுமா?</span><span class="en">Anything else? (optional)</span></label><textarea id="msg" name="message" placeholder="Help with cooking or kolam, a song or dance, a question…"></textarea></div>
+      <div class="full"><label for="with"><span class="ta" lang="ta">உங்களுடன் யார் வருகிறார்கள்?</span><span class="en">Who is coming with you? (optional)</span></label><textarea id="with" name="coming_with" placeholder="நண்பர்கள், குடும்பத்தினர், சக பணியாளர்கள் · Friends, family, colleagues"></textarea></div>
+      <div class="full"><label for="msg"><span class="ta" lang="ta">உங்கள் ஆலோசனைகள்</span><span class="en">Suggestions (optional)</span></label><textarea id="msg" name="suggestions"></textarea></div>
     </div>
     <button class="btn" id="send"><span lang="ta">பதிவு செய்க</span> Register</button>
     <p class="status" id="status" role="status"></p>
@@ -232,6 +240,8 @@ footer a{color:var(--gold);overflow-wrap:anywhere}
 <footer><div class="wrap"><span class="ta" lang="ta">பொங்கலோ பொங்கல்!</span>Questions? <a href="mailto:iitropartamilmandram@gmail.com">iitropartamilmandram@gmail.com</a></div></footer>
 
 <script>
+// Google Sheet link: paste the web app URL between the quotes. While it is empty, replies go to Formspree.
+const SHEET_URL = '';
 (() => {
   const $ = id => document.getElementById(id), form = $('f'), st = $('status'), nums = [$('adults'), $('children')];
   const val = i => Math.min(+i.max, Math.max(+i.min, parseInt(i.value, 10) || 0));
@@ -253,8 +263,10 @@ footer a{color:var(--gold);overflow-wrap:anywhere}
     const t = sync(), name = $('name').value.trim();
     $('send').disabled = true; st.className = 'status'; st.textContent = 'அனுப்புகிறோம்… Sending…';
     try {
-      const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-      if (r.ok) {
+      const data = new FormData(form);
+      const r = SHEET_URL ? await fetch(SHEET_URL, { method: 'POST', body: new URLSearchParams(data) })
+                          : await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      if (r.ok && (!SHEET_URL || (await r.json()).ok)) {
         $('who').textContent = name; $('num').textContent = t + (t === 1 ? ' person' : ' people');
         form.reset(); sync(); st.textContent = '';
         form.hidden = true; $('done').hidden = false; $('done').focus();

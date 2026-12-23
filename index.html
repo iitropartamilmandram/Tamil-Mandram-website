@@ -421,14 +421,68 @@ a.contact:hover{transform:none;color:var(--gold)}
   .card:hover img.on,.card:hover img:only-of-type{transform:none}
   .g-grid .cap p{color:var(--muted)}
 }
-.rsvp{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0 0 40px;padding:26px 0;border-block:1px solid var(--line-2)}
-.rsvp b{display:block;font-size:1.7rem;line-height:1.5;color:var(--gold)}
-.rsvp .btn .ta{font-size:1rem}
 [data-until][hidden]{display:none}
+.fields>*{min-width:0}.fld select{text-overflow:ellipsis}
 /* cover photo */
 .hero-bg img:first-child{transform:scale(1.09);transform-origin:0 45%}
 .hero .btn-line{background:rgba(28,5,9,.45)}
 @media(min-width:981px){.nav:not(.scrolled) .links a:not(.cta){color:var(--ink);text-shadow:0 1px 8px rgba(28,5,9,.85)}}
+/* Pongal 2027 registration */
+.pr{--err:#ff9aa6;border-top:1px solid var(--line);scroll-margin-top:60px}
+.pr-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.pr h2 .ta{display:block;color:var(--gold);font-weight:700;font-size:clamp(2.2rem,4.2vw,3.2rem);line-height:1.4}
+.pr h2 .en{display:block;font:500 1.55rem/1.35 "Fraunces",serif}
+.pr .invite{margin-top:18px;font-size:1.15rem;font-weight:700;line-height:1.7;color:var(--ink)}
+.pr-side p{color:var(--body)}
+.pr-facts{margin:26px 0;border-top:1px solid var(--line-2)}
+.pr-facts div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pr-facts dt{color:var(--muted);font-size:.95rem;line-height:1.55}.pr-facts dd{line-height:1.55;font-weight:600}
+.pr-facts .ta{display:block}
+.pr-side img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 78%;border-radius:6px}
+.pr form{margin-top:36px}
+.pr select{text-overflow:ellipsis}.pr .fields>*{min-width:0}
+.pr .fields{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
+.pr .full{grid-column:1/-1}
+.pr label,.pr legend{display:block;margin-bottom:9px;line-height:1.5}
+.pr label .ta,.pr legend .ta{display:block;font-weight:700;font-size:1.04rem}
+.pr label .en,.pr legend .en{color:var(--muted);font-size:.92rem}
+.pr input,.pr select,.pr textarea{width:100%;min-height:52px;padding:13px 16px;border:1px solid var(--line-2);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem}
+.pr textarea{min-height:104px;resize:vertical;display:block}
+.pr ::placeholder{color:var(--faint);opacity:1}
+.pr input:focus,.pr select:focus,.pr textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+.pr optgroup{color:#7a1020;background:#fff;font-style:normal}
+.pr select{text-overflow:ellipsis;appearance:none;-webkit-appearance:none;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23e9a93a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:42px}
+.pr option{color:#222;background:#fff}
+.pr fieldset{border:0;border-block:1px solid var(--line-2);padding:28px 0}
+.pr legend{float:left;width:100%;margin-bottom:18px}
+.pr legend .ta{color:var(--gold);font-size:1.25rem}
+.pr .count{clear:both;display:grid;grid-template-columns:1fr 1fr auto;gap:24px;align-items:end}
+.pr .step{display:flex;max-width:220px}
+.pr .step button{flex:none;width:52px;height:52px;border:1px solid var(--line-2);background:var(--surface);color:var(--gold);font-size:1.5rem;line-height:1;cursor:pointer;border-radius:6px 0 0 6px}
+.pr .step button:last-child{border-radius:0 6px 6px 0}
+.pr .step button:hover:not([disabled]){background:#451521}.pr .step button[disabled]{color:var(--faint);opacity:.55;cursor:default}
+.pr .step input{text-align:center;border-radius:0;border-inline:0;font-weight:700;font-size:1.15rem;padding:0;-moz-appearance:textfield;appearance:textfield}
+.pr .step input::-webkit-inner-spin-button{-webkit-appearance:none}
+.pr .total{text-align:right;min-width:120px;line-height:1.4;color:var(--muted);font-size:.92rem}
+.pr .total b{display:block;color:var(--gold);font:500 2.6rem/1.1 "Fraunces",serif}
+.pr form>.btn{width:100%;margin-top:30px;min-height:58px;font-size:1.08rem}
+.pr .status{margin-top:16px;text-align:center;font-weight:600;min-height:1.6em;overflow-wrap:anywhere}
+.pr .status.err{color:var(--err)}
+.pr .trap{position:absolute;left:-9999px}
+.pr .done{margin-top:36px;padding:34px 0;border-block:1px solid var(--line-2)}
+.pr .done .ta{display:block;color:var(--gold);font-weight:700;font-size:1.6rem;line-height:1.6}
+.pr .done p{margin-top:8px}
+.pr .done button{margin-top:22px;background:none;border:1px solid var(--line-2);color:var(--ink)}
+.pr form{margin-top:0}
+.pr .btn{justify-content:center;cursor:pointer}
+.pr form>.btn{border:0}
+.pr [hidden]{display:none!important}
+@media(max-width:980px){.pr-grid{grid-template-columns:1fr;gap:44px}.pr-side img{aspect-ratio:3/2}}
+@media(max-width:600px){
+  .pr .fields{grid-template-columns:1fr}
+  .pr .count{grid-template-columns:1fr 1fr;gap:22px 14px}.pr .step button{width:46px}
+  .pr .total{grid-column:1/-1;text-align:left;display:flex;align-items:baseline;gap:12px}
+}
 </style>
 </head>
 <body>
@@ -480,7 +534,7 @@ a.contact:hover{transform:none;color:var(--gold)}
       <h1 class="rv d1"><span class="ta">தமிழ் மன்றம்</span><span class="en">Welcome to Tamil Mandram</span></h1>
       <p class="lead rv d2">The Tamil cultural society of IIT Ropar, a home for Tamil language, art and community on the banks of the Sutlej in the heart of Punjab.</p>
       <div class="hero-cta rv d3">
-        <a href="pongal-2027.html" class="btn btn-gold" data-until="2027-01-16">Register for Pongal 2027</a>
+        <a href="#register" class="btn btn-gold" data-until="2027-01-16">Register for Pongal 2027</a>
         <a href="#join" class="btn btn-line">Become a member</a>
       </div>
       <div class="hero-dots" id="heroDots"></div>
@@ -583,6 +637,74 @@ a.contact:hover{transform:none;color:var(--gold)}
   </div>
 </section>
 
+<!-- PONGAL 2027 REGISTRATION: hides itself after the date in data-until -->
+<section class="sec pr" id="register" data-until="2027-01-16">
+  <div class="wrap pr-grid">
+    <div class="pr-side">
+      <h2><span class="ta" lang="ta">பொங்கல் 2027</span><span class="en">Pongal 2027</span></h2>
+      <p class="invite ta" lang="ta">எங்களுடன் பொங்கல் கொண்டாட வாருங்கள்!</p>
+      <p>Come and celebrate Pongal with us. One form is enough for your whole family or group.</p>
+      <dl class="pr-facts">
+      <div><dt><span class="ta" lang="ta">விழா நாள்</span>Date</dt><dd><span class="ta" lang="ta">சனிக்கிழமை, 16 ஜனவரி 2027</span>Saturday, 16 January 2027</dd></div>
+      <!-- EDIT HERE: when the time and venue are fixed, replace the words in the line below -->
+      <div><dt><span class="ta" lang="ta">நேரம், இடம்</span>Time and venue</dt><dd><span class="ta" lang="ta">விரைவில் அறிவிக்கப்படும்</span>To be announced soon</dd></div>
+    </dl>
+      <img src="pongal.jpg" alt="Pongal pots with marigolds, fruit on a banana leaf and a colourful kolam at IIT Ropar" loading="lazy">
+    </div>
+    <div>
+  <form id="r-f" action="https://formspree.io/f/xnjykbpk" method="POST">
+    <input type="hidden" name="_subject" value="Pongal 2027 registration">
+    <input type="hidden" name="form" value="Pongal 2027">
+    <div class="trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+    <div class="fields">
+      <div><label for="r-name"><span class="ta" lang="ta">பெயர்</span><span class="en">Name</span></label><input id="r-name" name="name" type="text" required autocomplete="name"></div>
+      <div><label for="r-email"><span class="ta" lang="ta">மின்னஞ்சல்</span><span class="en">Email</span></label><input id="r-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+      <div><label for="r-phone"><span class="ta" lang="ta">கைபேசி எண்</span><span class="en">Mobile number (optional)</span></label><input id="r-phone" name="mobile" type="tel" autocomplete="tel" pattern="[0-9+ \-]{10,17}" title="10 digit mobile number"></div>
+      <div><label for="r-dept"><span class="ta" lang="ta">துறை</span><span class="en">Department (optional)</span></label>
+        <select id="r-dept" name="department">
+            <option value="" selected>தேர்ந்தெடுக்கவும் · Select one</option>
+            <optgroup label="பொறியியல் · Engineering &amp; Technology"><option>BioMedical Engineering</option><option>Chemical Engineering</option><option>Civil Engineering</option><option>Computer Science &amp; Engineering</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>Metallurgical &amp; Materials Engineering</option></optgroup>
+            <optgroup label="அறிவியல், மானுடவியல் · Sciences &amp; Humanities"><option>Chemistry</option><option>Physics</option><option>Mathematics</option><option>Humanities &amp; Social Sciences</option></optgroup>
+            <optgroup label="பள்ளி, மையங்கள் · Schools &amp; Centres"><option>School of Artificial Intelligence and Data Engineering (sAIDE)</option><option>Centres / Hubs / Startups</option><option>Other</option></optgroup>
+        </select></div>
+      <div class="full"><label for="r-role"><span class="ta" lang="ta">நீங்கள் யார்?</span><span class="en">You are a…</span></label>
+        <select id="r-role" name="role" required>
+          <option value="" disabled selected>தேர்ந்தெடுக்கவும் · Select one</option>
+          <option value="UG student">இளநிலை மாணவர் · UG student</option>
+          <option value="PG student (M.Tech / M.Sc)">முதுநிலை மாணவர் · PG student (M.Tech / M.Sc)</option>
+          <option value="PhD scholar">முனைவர் பட்ட ஆய்வாளர் · PhD scholar</option>
+          <option value="Faculty / Staff">ஆசிரியர் / பணியாளர் · Faculty / Staff</option>
+          <option value="Alumnus / Other">முன்னாள் மாணவர் / மற்றவர் · Alumnus / Other</option>
+        </select></div>
+
+      <fieldset class="full">
+        <legend><span class="ta" lang="ta">எத்தனை பேர் வருகிறீர்கள்?</span><span class="en">How many of you are coming?</span></legend>
+        <div class="count">
+          <div><label for="r-adults"><span class="ta" lang="ta">பெரியவர்கள்</span><span class="en">Adults, with you</span></label>
+            <div class="step"><button type="button" data-d="-1" aria-label="One adult fewer">−</button><input id="r-adults" name="adults" type="number" inputmode="numeric" min="1" max="30" value="1" required><button type="button" data-d="1" aria-label="One adult more">+</button></div></div>
+          <div><label for="r-children"><span class="ta" lang="ta">குழந்தைகள்</span><span class="en">Children</span></label>
+            <div class="step"><button type="button" data-d="-1" aria-label="One child fewer">−</button><input id="r-children" name="children" type="number" inputmode="numeric" min="0" max="30" value="0" required><button type="button" data-d="1" aria-label="One child more">+</button></div></div>
+          <div class="total" aria-live="polite"><span><span lang="ta">மொத்தம்</span> · Total</span><b id="r-total">1</b></div>
+        </div>
+        <input type="hidden" name="total_people" id="r-totalField">
+      </fieldset>
+
+      <div class="full"><label for="r-with"><span class="ta" lang="ta">உங்களுடன் யார் வருகிறார்கள்?</span><span class="en">Who is coming with you? (optional)</span></label><textarea id="r-with" name="coming_with" placeholder="நண்பர்கள், குடும்பத்தினர், சக பணியாளர்கள் · Friends, family, colleagues"></textarea></div>
+      <div class="full"><label for="r-msg"><span class="ta" lang="ta">உங்கள் ஆலோசனைகள்</span><span class="en">Suggestions (optional)</span></label><textarea id="r-msg" name="suggestions"></textarea></div>
+    </div>
+    <button class="btn btn-gold" id="r-send"><span lang="ta">பதிவு செய்க</span> Register</button>
+    <p class="status" id="r-status" role="status"></p>
+  </form>
+
+  <div class="done" id="r-done" tabindex="-1" hidden>
+    <span class="ta" lang="ta">நன்றி! பொங்கலில் சந்திப்போம்.</span>
+    <p>Thank you, <span id="r-who"></span>. You are registered for <b id="r-num"></b>. See you on Saturday, 16 January 2027. We will share the time and venue soon.</p>
+    <button type="button" class="btn" id="r-again">Register someone else</button>
+  </div>
+    </div>
+  </div>
+</section>
+
 <!-- PONGAL -->
 <section class="sec pongal" id="pongal">
   <div class="wrap">
@@ -590,10 +712,6 @@ a.contact:hover{transform:none;color:var(--gold)}
       <h2 class="h2 rv d1"><span class="ta">பொங்கல்</span> Pongal, year by year</h2>
       <p class="lead rv d2">Pongal, the Tamil harvest festival, is the heart of our calendar: the boiling-over pot, the kolam at the doorstep, sugarcane, and a feast shared by all. Tap any photo to view it full size.</p>
     </div>
-    <a class="rsvp rv" href="pongal-2027.html" data-until="2027-01-16">
-      <span><b class="ta" lang="ta">பொங்கல் 2027</b><span>Saturday, 16 January 2027. Celebrate with us and tell us who is coming.</span></span>
-      <span class="btn btn-gold"><span class="ta" lang="ta">பதிவு செய்க</span> Register</span>
-    </a>
     <div class="p-grid">
       <figure class="card span-3 tall rv" data-ta="பொங்கல் 2025" data-en="Our very first Pongal, January 2025">
         <img src="pongal-2025.jpg" alt="Tamil Mandram Pongal 2025 group photo" loading="lazy">
@@ -747,7 +865,14 @@ a.contact:hover{transform:none;color:var(--gold)}
       <div class="fields">
         <div class="fld"><label for="f-name">Name</label><input id="f-name" type="text" name="name" required placeholder="Your name"></div>
         <div class="fld"><label for="f-email">Email</label><input id="f-email" type="email" name="email" required placeholder="you@example.com"></div>
-        <div class="fld"><label for="f-dept">Department / Roll no.</label><input id="f-dept" type="text" name="department" placeholder="e.g. Mechanical, 2024MEZ..."></div>
+        <div class="fld"><label for="f-dept">Department</label>
+          <select id="f-dept" name="department">
+            <option value="" selected>Select one</option>
+            <optgroup label="Engineering &amp; Technology"><option>BioMedical Engineering</option><option>Chemical Engineering</option><option>Civil Engineering</option><option>Computer Science &amp; Engineering</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>Metallurgical &amp; Materials Engineering</option></optgroup>
+            <optgroup label="Sciences &amp; Humanities"><option>Chemistry</option><option>Physics</option><option>Mathematics</option><option>Humanities &amp; Social Sciences</option></optgroup>
+            <optgroup label="Schools &amp; Centres"><option>School of Artificial Intelligence and Data Engineering (sAIDE)</option><option>Centres / Hubs / Startups</option><option>Other</option></optgroup>
+          </select>
+        </div>
         <div class="fld"><label for="f-role">You are a…</label>
           <select id="f-role" name="role" required>
             <option value="" disabled selected>Select one</option>
@@ -843,7 +968,7 @@ a.contact:hover{transform:none;color:var(--gold)}
   }
 
   // Pongal 2027 registration links disappear by themselves after their date
-  $$('a[data-until]').forEach(a => { if (new Date() > new Date(a.dataset.until + 'T23:59:59')) a.hidden = true; });
+  $$('a[data-until], section[data-until]').forEach(a => { if (new Date() > new Date(a.dataset.until + 'T23:59:59')) a.hidden = true; });
 
   // nav, progress, back to top, active link
   const nav = $('#nav'), prog = $('#progress'), totop = $('#totop');
@@ -945,6 +1070,44 @@ a.contact:hover{transform:none;color:var(--gold)}
       else { st.textContent = 'Something went wrong. Please email iitropartamilmandram@gmail.com.'; st.className = 'status err'; }
     } catch { st.textContent = 'Network error. Please email iitropartamilmandram@gmail.com.'; st.className = 'status err'; }
   });
+})();
+</script>
+<script>
+// Google Sheet link: paste the web app URL between the quotes. While it is empty, replies go to Formspree.
+(() => {
+  const SHEET_URL = '';
+  const $ = id => document.getElementById('r-' + id), form = $('f'), st = $('status'), nums = [$('adults'), $('children')];
+  const val = i => Math.min(+i.max, Math.max(+i.min, parseInt(i.value, 10) || 0));
+  const sync = () => {
+    const t = val(nums[0]) + val(nums[1]);
+    $('total').textContent = t; $('totalField').value = t;
+    nums.forEach(i => { const b = i.parentNode.querySelectorAll('button'); b[0].disabled = val(i) <= +i.min; b[1].disabled = val(i) >= +i.max; });
+    return t;
+  };
+  nums.forEach(i => {
+    i.addEventListener('input', sync);
+    i.addEventListener('change', () => { i.value = val(i); sync(); });
+    i.parentNode.querySelectorAll('button').forEach(b => b.onclick = () => { i.value = val(i) + +b.dataset.d; i.value = val(i); sync(); });
+  });
+  sync();
+  const fail = () => { st.className = 'status err'; st.textContent = 'பதிவு ஆகவில்லை. Not registered. Please try again, or email iitropartamilmandram@gmail.com.'; };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const t = sync(), name = $('name').value.trim();
+    $('send').disabled = true; st.className = 'status'; st.textContent = 'அனுப்புகிறோம்… Sending…';
+    try {
+      const data = new FormData(form);
+      const r = SHEET_URL ? await fetch(SHEET_URL, { method: 'POST', body: new URLSearchParams(data) })
+                          : await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      if (r.ok && (!SHEET_URL || (await r.json()).ok)) {
+        $('who').textContent = name; $('num').textContent = t + (t === 1 ? ' person' : ' people');
+        form.reset(); sync(); st.textContent = '';
+        form.hidden = true; $('done').hidden = false; $('done').focus();
+      } else fail();
+    } catch { fail(); }
+    $('send').disabled = false;
+  });
+  $('again').onclick = () => { $('done').hidden = true; form.hidden = false; $('name').focus(); };
 })();
 </script>
 </body>
