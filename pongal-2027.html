@@ -241,7 +241,7 @@ footer a{color:var(--gold);overflow-wrap:anywhere}
 
 <script>
 // Google Sheet link: paste the web app URL between the quotes. While it is empty, replies go to Formspree.
-const SHEET_URL = '';
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbx6NsN-dkVkCSXp0Agh9m6ME2PDORVIKhMTaCEg0UtnlaknTxjB4SWdDpOcXVUsmtQX1Q/exec';
 (() => {
   const $ = id => document.getElementById(id), form = $('f'), st = $('status'), nums = [$('adults'), $('children')];
   const val = i => Math.min(+i.max, Math.max(+i.min, parseInt(i.value, 10) || 0));
