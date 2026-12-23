@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>IIT Ropar Tamil Mandram · ஐஐடி ரோபார் தமிழ் மன்றம்</title>
 <meta name="description" content="The Tamil cultural society of IIT Ropar, a home for Tamil language, art and community on the banks of the Sutlej.">
-<meta name="theme-color" content="#131110">
+<meta name="theme-color" content="#1c0509">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@500;700;800&family=Anek+Tamil:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#131110;
-  --bg-2:#1a1715;
-  --surface:#221e1b;
-  --surface-2:#2a2521;
-  --ink:#f7f2e8;
-  --body:#ddd5c8;
-  --muted:#bdb3a4;
-  --faint:#a2988a;
-  --rose:#d8b877;
-  --gold:#d8b877;
-  --marigold:#d8b877;
-  --kumkum:#e58a7c;
+  --bg:#1c0509;
+  --bg-2:#2a0a10;
+  --surface:#361019;
+  --surface-2:#451521;
+  --ink:#f7ede0;
+  --body:#efe3d3;
+  --muted:#dccbb8;
+  --faint:#bba893;
+  --rose:#ff7a8a;
+  --gold:#e9a93a;
+  --marigold:#f08a2a;
+  --kumkum:#ff7a8a;
   --leaf:#3fb06a;
   --sky:#54a0e0;
   --line:rgba(247,237,224,.12);
@@ -53,9 +53,9 @@ section{position:relative}
 
 /* LED festival board */
 :root{--board:36px}
-.board{position:fixed;top:0;left:0;right:0;height:var(--board);z-index:95;background:#080706;border-bottom:1px solid #2a2521;overflow:hidden;display:flex;align-items:center}
+.board{position:fixed;top:0;left:0;right:0;height:var(--board);z-index:95;background:#050203;border-bottom:1px solid #2b0d12;overflow:hidden;display:flex;align-items:center}
 .board::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,transparent 1.1px,rgba(5,2,3,.38) 1.6px) 0 0/3px 3px}
-.board::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#080706,transparent 6%,transparent 94%,#080706)}
+.board::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#050203,transparent 6%,transparent 94%,#050203)}
 .board-track{display:flex;width:max-content;animation:board 46s linear infinite;white-space:nowrap}
 .board-msg{display:inline-flex;align-items:center;padding-right:70px;font-family:"Manrope","Noto Serif Tamil",sans-serif;font-weight:800;font-size:1.05rem;letter-spacing:.06em}
 .board-msg .ta{font-family:"Noto Serif Tamil","Anek Tamil",serif;letter-spacing:.02em;font-size:1.08rem;font-weight:700}
@@ -73,17 +73,17 @@ body.has-board .hero{padding-top:176px}
 /* progress + nav */
 .progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,var(--kumkum),var(--gold),var(--leaf),var(--sky))}
 .nav{position:fixed;top:0;left:0;right:0;z-index:90;transition:background .35s var(--ease),border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent}
-.nav.scrolled{background:rgba(19,17,16,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.nav.scrolled{background:rgba(28,5,9,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:76px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,var(--gold),var(--marigold));color:#131110;font-family:"Noto Serif Tamil",serif;font-weight:800;font-size:1.25rem}
+.brand-mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(140deg,var(--gold),var(--marigold));color:#1c0509;font-family:"Noto Serif Tamil",serif;font-weight:800;font-size:1.25rem}
 .brand-txt{line-height:1.15}
 .brand-txt .ta{display:block;font-size:1.02rem;font-weight:700;color:var(--gold)}
 .brand-txt small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .links{display:flex;align-items:center;gap:6px}
 .links a{font-size:.9rem;font-weight:600;color:var(--muted);padding:8px 12px;border-radius:99px;transition:color .2s,background .2s}
 .links a:hover,.links a.on{color:var(--ink);background:rgba(247,237,224,.07)}
-.links a.cta{color:#131110;background:linear-gradient(135deg,var(--gold),var(--marigold));margin-left:8px}
+.links a.cta{color:#1c0509;background:linear-gradient(135deg,var(--gold),var(--marigold));margin-left:8px}
 .links a.cta:hover{filter:brightness(1.08)}
 .burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line-2);place-items:center}
 .burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .3s var(--ease)}
@@ -95,7 +95,7 @@ body.has-board .hero{padding-top:176px}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.98rem;padding:15px 26px;border-radius:99px;transition:transform .25s var(--ease),filter .25s,background .25s,border-color .25s}
-.btn-gold{color:#131110;background:linear-gradient(135deg,var(--gold),var(--marigold));box-shadow:0 10px 30px -10px rgba(216,184,119,.6)}
+.btn-gold{color:#1c0509;background:linear-gradient(135deg,var(--gold),var(--marigold));box-shadow:0 10px 30px -10px rgba(233,169,58,.6)}
 .btn-gold:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .btn-line{border:1px solid var(--line-2);background:rgba(247,237,224,.04)}
 .btn-line:hover{border-color:var(--ink);transform:translateY(-2px)}
@@ -106,7 +106,7 @@ body.has-board .hero{padding-top:176px}
 .hero-bg{position:absolute;inset:0;z-index:-2}
 .hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease}
 .hero-bg img.on{opacity:1}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(19,17,16,.5) 0%,rgba(19,17,16,.08) 30%,rgba(19,17,16,.45) 72%,var(--bg) 100%),linear-gradient(90deg,rgba(19,17,16,.82) 0%,rgba(19,17,16,.5) 38%,rgba(19,17,16,.08) 68%,rgba(19,17,16,0) 85%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,5,9,.5) 0%,rgba(28,5,9,.08) 30%,rgba(28,5,9,.45) 72%,var(--bg) 100%),linear-gradient(90deg,rgba(28,5,9,.82) 0%,rgba(28,5,9,.5) 38%,rgba(28,5,9,.08) 68%,rgba(28,5,9,0) 85%)}
 .hero-grid{display:block;width:100%;max-width:var(--maxw)}
 .hello{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:99px;background:rgba(247,237,224,.08);border:1px solid var(--line-2);backdrop-filter:blur(8px);font-size:.9rem;font-weight:600}
 .hello i{width:8px;height:8px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(63,176,106,.25)}
@@ -120,7 +120,7 @@ body.has-board .hero{padding-top:176px}
 .hero-dots button{width:34px;height:4px;border-radius:4px;background:rgba(247,237,224,.25);transition:background .3s,width .3s}
 .hero-dots button.on{background:var(--gold);width:54px}
 .foot-kolam{width:150px;margin:0 auto 18px}
-.hero-kolam{position:absolute;top:calc(var(--board,0px) + 84px);right:max(28px,calc((100vw - var(--maxw))/2 + 28px));width:215px;opacity:.78;z-index:0;pointer-events:none;filter:drop-shadow(0 0 18px rgba(216,184,119,.25))}
+.hero-kolam{position:absolute;top:calc(var(--board,0px) + 84px);right:max(28px,calc((100vw - var(--maxw))/2 + 28px));width:215px;opacity:.78;z-index:0;pointer-events:none;filter:drop-shadow(0 0 18px rgba(233,169,58,.25))}
 body:not(.has-board) .hero-kolam{top:100px}
 @media(max-width:980px){.hero-kolam{width:150px;opacity:.6}}
 @media(max-width:600px){.hero-kolam{width:104px;right:18px;top:calc(var(--board,0px) + 92px)}}
@@ -147,7 +147,7 @@ body:not(.has-board) .hero-kolam{top:100px}
 .v-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
 .v-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
 .v-photo img{width:100%;height:100%;object-fit:cover}
-.v-photo .tag{position:absolute;left:18px;bottom:18px;padding:8px 14px;border-radius:99px;background:rgba(19,17,16,.7);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;border:1px solid var(--line-2)}
+.v-photo .tag{position:absolute;left:18px;bottom:18px;padding:8px 14px;border-radius:99px;background:rgba(28,5,9,.7);backdrop-filter:blur(8px);font-size:.82rem;font-weight:600;border:1px solid var(--line-2)}
 .v-photo::before{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;background:linear-gradient(140deg,var(--gold),transparent 40%,transparent 60%,var(--kumkum));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:2;pointer-events:none}
 .kural{margin-top:34px;padding:34px 34px 30px;border-radius:var(--r);background:linear-gradient(160deg,var(--surface),var(--bg-2));border:1px solid var(--line);position:relative}
 .kural::before{content:"“";position:absolute;top:-34px;left:24px;font-family:"Fraunces",serif;font-size:7rem;line-height:1;color:var(--gold);opacity:.9}
@@ -169,7 +169,7 @@ body:not(.has-board) .hero-kolam{top:100px}
 .stat b{display:block;font-family:"Fraunces",serif;font-size:2.4rem;font-weight:700;color:var(--gold);line-height:1}
 .stat b.ta{font-family:"Noto Serif Tamil",serif;font-size:1.35rem;line-height:1.35}
 .stat span{display:block;margin-top:10px;color:var(--muted);font-size:.9rem;line-height:1.45}
-.pull{margin-top:6px;padding:30px;border-radius:var(--r);border:1px solid var(--line);background:radial-gradient(circle at 0 0,rgba(216,184,119,.14),transparent 60%)}
+.pull{margin-top:6px;padding:30px;border-radius:var(--r);border:1px solid var(--line);background:radial-gradient(circle at 0 0,rgba(233,169,58,.14),transparent 60%)}
 .pull .ta{font-size:1.5rem;font-weight:700;color:var(--gold);line-height:1.6}
 .pull p{color:var(--muted);margin-top:10px}
 
@@ -182,8 +182,8 @@ body:not(.has-board) .hero-kolam{top:100px}
 .ev-row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 28px 26px;margin:0 -28px;scrollbar-width:none}
 .ev-row::-webkit-scrollbar{display:none}
 .ev{flex:0 0 340px;scroll-snap-align:start;padding:30px 28px;border-radius:24px;background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .35s var(--ease),border-color .3s}
-.ev:hover{transform:translateY(-6px);border-color:rgba(216,184,119,.5)}
-.ev::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,var(--glow,rgba(216,184,119,.22)),transparent 70%)}
+.ev:hover{transform:translateY(-6px);border-color:rgba(233,169,58,.5)}
+.ev::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,var(--glow,rgba(233,169,58,.22)),transparent 70%)}
 .ev .when{font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
 .ev .ta{display:block;font-size:1.5rem;font-weight:700;color:var(--gold);margin-top:18px;line-height:1.45}
 .ev h3{font-family:"Fraunces",serif;font-size:1.4rem;font-weight:600;margin-top:4px}
@@ -197,12 +197,12 @@ body:not(.has-board) .hero-kolam{top:100px}
 .card:hover img.on,.card:hover img:only-of-type{transform:scale(1.05)}
 .card.slides img{opacity:0}
 .card.slides img.on{opacity:1}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(12,10,9,.55) 70%,rgba(12,10,9,.86) 100%);z-index:1}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(20,3,6,.55) 70%,rgba(20,3,6,.86) 100%);z-index:1}
 .card .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 24px;z-index:2}
 .card .cap .ta{display:block;font-size:1.25rem;font-weight:700;color:var(--gold);line-height:1.45}
 .card .cap b{display:block;font-family:"Fraunces",serif;font-size:1.25rem;font-weight:600;margin-top:2px}
 .card .cap p{color:rgba(255,255,255,.9);font-size:.92rem;margin-top:6px;line-height:1.5}
-.card .count{position:absolute;top:16px;right:16px;z-index:2;display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:rgba(12,10,9,.6);backdrop-filter:blur(8px);font-size:.78rem;font-weight:700;border:1px solid var(--line-2)}
+.card .count{position:absolute;top:16px;right:16px;z-index:2;display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:rgba(20,3,6,.6);backdrop-filter:blur(8px);font-size:.78rem;font-weight:700;border:1px solid var(--line-2)}
 .card .count svg{width:14px;height:14px}
 .card .bar{position:absolute;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:3}
 .span-3{grid-column:span 3}.span-2{grid-column:span 2}.span-4{grid-column:span 4}.span-6{grid-column:span 6}
@@ -235,7 +235,7 @@ body:not(.has-board) .hero-kolam{top:100px}
 .contacts{display:grid;gap:12px;margin-top:34px}
 .contact{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;background:var(--surface);border:1px solid var(--line);transition:border-color .25s,transform .25s var(--ease)}
 a.contact:hover{border-color:var(--gold);transform:translateX(4px)}
-.contact .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(216,184,119,.14);color:var(--gold);flex:none}
+.contact .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(233,169,58,.14);color:var(--gold);flex:none}
 .contact .ic svg{width:21px;height:21px}
 .contact small{display:block;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:700}
 .contact span{font-weight:600;word-break:break-all}
@@ -249,7 +249,7 @@ a.contact:hover{border-color:var(--gold);transform:translateX(4px)}
 .fld input,.fld select,.fld textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line-2);background:rgba(247,237,224,.04);color:var(--ink);font:inherit;font-size:1rem;transition:border-color .2s,background .2s}
 .fld input::placeholder,.fld textarea::placeholder{color:var(--faint)}
 .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--gold);background:rgba(247,237,224,.08)}
-.fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23d8b877' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+.fld select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23e9a93a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
 .fld select option{color:#222}
 .fld textarea{min-height:110px;resize:vertical}
 .form .btn{width:100%;justify-content:center;margin-top:22px}
@@ -276,12 +276,12 @@ footer .brand{justify-content:center;margin:26px 0 18px}
 footer p{color:var(--muted);font-size:.92rem}
 footer .fine{margin-top:10px}
 footer .fine a{color:var(--gold)}
-.totop{position:fixed;right:22px;bottom:22px;z-index:80;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--marigold));color:#131110;box-shadow:0 12px 30px -10px rgba(0,0,0,.6);opacity:0;transform:translateY(16px);pointer-events:none;transition:all .35s var(--ease)}
+.totop{position:fixed;right:22px;bottom:22px;z-index:80;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--marigold));color:#1c0509;box-shadow:0 12px 30px -10px rgba(0,0,0,.6);opacity:0;transform:translateY(16px);pointer-events:none;transition:all .35s var(--ease)}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 .totop svg{width:20px;height:20px}
 
 /* lightbox */
-.lb{position:fixed;inset:0;z-index:200;background:rgba(8,7,6,.94);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;flex-direction:column;padding:70px 20px 30px}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(12,2,4,.94);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;flex-direction:column;padding:70px 20px 30px}
 .lb.open{display:flex}
 .lb img{max-width:min(1200px,100%);max-height:76vh;border-radius:16px;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:fade .35s ease}
 @keyframes fade{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
@@ -305,7 +305,7 @@ footer .fine a{color:var(--gold)}
 
 /* responsive */
 @media(max-width:980px){
-  .links{position:fixed;top:76px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:14px 20px 22px;background:rgba(19,17,16,.97);border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .4s var(--ease)}
+  .links{position:fixed;top:76px;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;padding:14px 20px 22px;background:rgba(28,5,9,.97);border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .4s var(--ease)}
   .nav.open .links{transform:none}
   .links a{padding:13px 14px;font-size:1rem}
   .links a.cta{margin:8px 0 0;text-align:center}
@@ -334,7 +334,7 @@ footer .fine a{color:var(--gold)}
   .lb-thumbs{display:none}
   .scroll-hint{display:none}
   .hero{min-height:0;padding-bottom:64px}
-  .hero::after{background:linear-gradient(180deg,rgba(19,17,16,.55),rgba(19,17,16,.45) 40%,rgba(19,17,16,.8) 85%,var(--bg))}
+  .hero::after{background:linear-gradient(180deg,rgba(28,5,9,.55),rgba(28,5,9,.45) 40%,rgba(28,5,9,.8) 85%,var(--bg))}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -345,7 +345,7 @@ footer .fine a{color:var(--gold)}
 }
 
 /* ---------- refined look: near-black, one gold, photos carry the colour ---------- */
-.h2,.hero h1 .en,.ev h3,.form h3,.way b,.card .cap b{font-weight:500}
+.h2,.ev h3,.form h3,.way b,.card .cap b{font-weight:500}
 .h2{font-size:clamp(2rem,3.9vw,3rem);line-height:1.14;margin-top:0;text-wrap:balance}
 .eyebrow{margin-bottom:14px}.eyebrow::before{display:none}
 .lead{text-wrap:pretty}
@@ -356,20 +356,6 @@ footer .fine a{color:var(--gold)}
 .links a:hover,.links a.on{background:none;color:var(--gold)}
 .links a.cta,.links a.cta:hover{color:var(--bg);background:var(--gold)}
 .progress{height:2px;background:var(--gold)}
-.hero,body.has-board .hero{display:block;min-height:0;padding:150px 0 110px}
-.hero::after{display:none}
-.hero-grid{display:grid;max-width:none;grid-template-columns:minmax(400px,.62fr) 1fr;gap:56px;align-items:center;padding-left:max(28px,calc((100vw - var(--maxw))/2 + 28px))}
-.hero-kolam,body:not(.has-board) .hero-kolam{position:static;width:112px;opacity:1;filter:none;margin:0 0 20px -6px}
-.hero h1{margin:0}
-.hero h1 .ta{display:block;font-size:clamp(3.4rem,6vw,5.6rem);line-height:1.32;margin:0;padding:0;font-weight:700;background:none;color:var(--gold);filter:none}
-.hero h1 .en{font-size:clamp(1.4rem,2.1vw,1.8rem);line-height:1.3;margin-top:14px;color:var(--ink)}
-.hero p.lead{color:var(--body);text-shadow:none;font-size:1.08rem;max-width:40ch}
-.hero-photo{position:relative}
-.hero-bg{position:relative;inset:auto;z-index:0;aspect-ratio:3/2;overflow:hidden;border-radius:6px 0 0 6px;background:var(--surface)}
-.hero-bg img:nth-child(2){object-position:50% 70%}
-.hero-dots{margin-top:18px}
-.hero-dots button{height:20px;background:linear-gradient(var(--line-2),var(--line-2)) center/100% 2px no-repeat;border-radius:0}
-.hero-dots button.on{background:linear-gradient(var(--gold),var(--gold)) center/100% 2px no-repeat}
 .valluvar{border-top:1px solid var(--line)}
 .v-photo,.v-photo::before{border-radius:6px}.v-photo{box-shadow:none}.v-photo::before{display:none}
 .v-photo .tag{left:0;bottom:0;border:0;border-radius:0 6px 0 0;backdrop-filter:none;background:var(--bg);color:var(--muted)}
@@ -387,7 +373,7 @@ footer .fine a{color:var(--gold)}
 .ev .ta{margin-top:10px}
 .card{border:0;border-radius:6px}
 .p-grid,.g-grid{gap:14px}
-.card::after{background:linear-gradient(180deg,transparent 48%,rgba(12,10,9,.62) 72%,rgba(12,10,9,.92) 100%)}
+.card::after{background:linear-gradient(180deg,transparent 48%,rgba(20,3,6,.62) 72%,rgba(20,3,6,.92) 100%)}
 .card .count{border:0;border-radius:4px}
 .card .cap p{max-width:46ch}
 .t-big{background:none;color:var(--gold);font-weight:500}
@@ -409,23 +395,14 @@ a.contact:hover{transform:none;color:var(--gold)}
 .vazhga{background:none;color:var(--gold);font-weight:700}
 .lb img,.lb-thumbs img{border-radius:4px}
 @media(max-width:980px){
-  .hero,body.has-board .hero{padding:142px 0 72px}
-  .hero-grid{grid-template-columns:minmax(0,1fr);gap:40px;padding-left:28px}
   .ev-row{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
-  .hero,body.has-board .hero{padding:132px 0 60px}
-  .hero::after{display:none}
-  .hero-grid{padding-left:18px}
-  .hero-text{padding-right:18px}
-  .hero-kolam,body:not(.has-board) .hero-kolam{width:84px;margin-bottom:12px}
-  .hero h1 .ta{font-size:clamp(2.7rem,13.4vw,3.6rem)}
   .ev-row{grid-template-columns:1fr;padding:0;margin:0}
   .ev{padding:22px 0 32px}
   .stat{padding:20px 0;border-bottom:1px solid var(--line)}.stat:hover{padding:20px 0;border-bottom:1px solid var(--line)}
   .p-grid,.g-grid{grid-auto-rows:270px}
 }
-@media(min-width:981px) and (max-width:1180px){.hero-grid{grid-template-columns:minmax(350px,.7fr) 1fr;gap:36px}}
 /* captions sit under the photo, never over people */
 .p-grid{grid-auto-rows:auto;gap:36px 14px}
 .p-grid .card{grid-row:auto;background:none;border-radius:0}
@@ -434,8 +411,7 @@ a.contact:hover{transform:none;color:var(--gold)}
 .p-grid .card .cap{position:static;padding:416px 0 0}
 .p-grid .card:hover img.on,.p-grid .card:hover img:only-of-type{transform:none}
 .p-grid .cap p{color:var(--muted)}
-.hero-bg img:first-child{transform:scale(1.07);transform-origin:0 45%}
-.hero-kolam .p,.foot-kolam .p{stroke-width:4}
+.foot-kolam .p{stroke-width:4}
 @media(max-width:600px){
   .p-grid,.g-grid{grid-auto-rows:auto;gap:30px}
   .g-grid .card{background:none;border-radius:0}
@@ -445,6 +421,14 @@ a.contact:hover{transform:none;color:var(--gold)}
   .card:hover img.on,.card:hover img:only-of-type{transform:none}
   .g-grid .cap p{color:var(--muted)}
 }
+.rsvp{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0 0 40px;padding:26px 0;border-block:1px solid var(--line-2)}
+.rsvp b{display:block;font-size:1.7rem;line-height:1.5;color:var(--gold)}
+.rsvp .btn .ta{font-size:1rem}
+[data-until][hidden]{display:none}
+/* cover photo */
+.hero-bg img:first-child{transform:scale(1.09);transform-origin:0 45%}
+.hero .btn-line{background:rgba(28,5,9,.45)}
+@media(min-width:981px){.nav:not(.scrolled) .links a:not(.cta){color:var(--ink);text-shadow:0 1px 8px rgba(28,5,9,.85)}}
 </style>
 </head>
 <body>
@@ -486,9 +470,23 @@ a.contact:hover{transform:none;color:var(--gold)}
 
 <!-- HERO -->
 <section class="hero" id="top">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <div class="hero-kolam" aria-hidden="true"><svg class="kolam" viewBox="0 0 400 400">
+  <div class="hero-bg" id="heroBg">
+    <img src="pongal-2025.jpg" alt="" class="on">
+    <img src="pongal-2026.jpg" alt="">
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hello rv"><i></i><span class="ta">வணக்கம்</span> Welcome</span>
+      <h1 class="rv d1"><span class="ta">தமிழ் மன்றம்</span><span class="en">Welcome to Tamil Mandram</span></h1>
+      <p class="lead rv d2">The Tamil cultural society of IIT Ropar, a home for Tamil language, art and community on the banks of the Sutlej in the heart of Punjab.</p>
+      <div class="hero-cta rv d3">
+        <a href="pongal-2027.html" class="btn btn-gold" data-until="2027-01-16">Register for Pongal 2027</a>
+        <a href="#join" class="btn btn-line">Become a member</a>
+      </div>
+      <div class="hero-dots" id="heroDots"></div>
+    </div>
+  </div>
+  <div class="hero-kolam" aria-hidden="true"><svg class="kolam" viewBox="0 0 400 400">
         <g transform="translate(200,200)">
           <path class="p" pathLength="1" stroke="#e9a93a" style="animation-delay:.2s" d="M0 -18 C 24 -42, 24 -90, 0 -110 C -24 -90, -24 -42, 0 -18 Z"/>
           <path class="p" pathLength="1" stroke="#e0445a" style="animation-delay:.32s" transform="rotate(45)" d="M0 -18 C 24 -42, 24 -90, 0 -110 C -24 -90, -24 -42, 0 -18 Z"/>
@@ -519,21 +517,7 @@ a.contact:hover{transform:none;color:var(--gold)}
           <circle class="d" cx="-64" cy="-64" r="3" fill="#e0445a" style="animation-delay:1.15s"/>
         </g>
       </svg></div>
-      <h1><span class="ta">தமிழ் மன்றம்</span><span class="en">Welcome to Tamil Mandram</span></h1>
-      <p class="lead">The Tamil cultural society of IIT Ropar, a home for Tamil language, art and community on the banks of the Sutlej in the heart of Punjab.</p>
-      <div class="hero-cta">
-        <a href="#join" class="btn btn-gold">Become a member</a>
-        <a href="#events" class="btn btn-line">See what we do</a>
-      </div>
-    </div>
-    <div class="hero-photo">
-      <div class="hero-bg" id="heroBg">
-        <img src="pongal-2025.jpg" alt="The Tamil Mandram gathered for Pongal 2025 at IIT Ropar" class="on">
-        <img src="pongal-2026.jpg" alt="The Tamil Mandram gathered for Pongal 2026 at IIT Ropar">
-      </div>
-      <div class="hero-dots" id="heroDots"></div>
-    </div>
-  </div>
+  <div class="scroll-hint" aria-hidden="true">Scroll<i></i></div>
 </section>
 
 <!-- THIRUVALLUVAR -->
@@ -606,6 +590,10 @@ a.contact:hover{transform:none;color:var(--gold)}
       <h2 class="h2 rv d1"><span class="ta">பொங்கல்</span> Pongal, year by year</h2>
       <p class="lead rv d2">Pongal, the Tamil harvest festival, is the heart of our calendar: the boiling-over pot, the kolam at the doorstep, sugarcane, and a feast shared by all. Tap any photo to view it full size.</p>
     </div>
+    <a class="rsvp rv" href="pongal-2027.html" data-until="2027-01-16">
+      <span><b class="ta" lang="ta">பொங்கல் 2027</b><span>Saturday, 16 January 2027. Celebrate with us and tell us who is coming.</span></span>
+      <span class="btn btn-gold"><span class="ta" lang="ta">பதிவு செய்க</span> Register</span>
+    </a>
     <div class="p-grid">
       <figure class="card span-3 tall rv" data-ta="பொங்கல் 2025" data-en="Our very first Pongal, January 2025">
         <img src="pongal-2025.jpg" alt="Tamil Mandram Pongal 2025 group photo" loading="lazy">
@@ -853,6 +841,9 @@ a.contact:hover{transform:none;color:var(--gold)}
       const msg = $('#boardMsg'); $('#boardTrack').appendChild(msg.cloneNode(true)).removeAttribute('id');
     }
   }
+
+  // Pongal 2027 registration links disappear by themselves after their date
+  $$('a[data-until]').forEach(a => { if (new Date() > new Date(a.dataset.until + 'T23:59:59')) a.hidden = true; });
 
   // nav, progress, back to top, active link
   const nav = $('#nav'), prog = $('#progress'), totop = $('#totop');
